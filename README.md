@@ -6,7 +6,7 @@ Passionné par la programmation et la création de projets informatiques, je dé
 
 Mon objectif est de poursuivre mes études en informatique et de développer des projets personnels de plus en plus ambitieux.
 
-## 🛠️ Technologies et outils
+##  Technologies et outils
 
 - Python
 - Git et GitHub
@@ -14,7 +14,7 @@ Mon objectif est de poursuivre mes études en informatique et de développer des
 - PySide6 / Qt Designer
 - Kivy
 
-## 🚀 Mes projets
+##  Mes projets
 
 ### ABSOLUTE – The Unwinnable Game
 Jeu développé en Python avec une logique de devinette, un système de statistiques et une interface graphique.
@@ -30,7 +30,7 @@ Projet personnel de développement d'un assistant intelligent.
 
 Objectif : construire progressivement une architecture organisée, modulaire et évolutive, avec Python.
 
-## 🎯 Mes objectifs
+## Les objectifs
 
 - Approfondir Python et la programmation orientée objet.
 - Progresser en algorithmique.
@@ -40,4 +40,4 @@ Objectif : construire progressivement une architecture organisée, modulaire et 
 
 ---
 
-*Apprendre, construire, comprendre et progresser.*
+*Apprendre, construire, comprendre et progresser.
