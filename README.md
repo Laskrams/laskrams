@@ -1,43 +1,38 @@
-# Bonjour, moi c'est Nehemie 👋
+# Bonjour, moi c'est Néhémie👋
 
-## Développeur en apprentissage | Python & Informatique
+### Passionné par la programmation et le développement informatique
 
-Passionné par la programmation et la création de projets informatiques, je développe progressivement mes compétences en Python, en algorithmique et en développement d'applications.
+Je suis actuellement en apprentissage dans le domaine du développement informatique. J'aime comprendre le fonctionnement des programmes, concevoir des applications et construire des projets personnels.
 
-Mon objectif est de poursuivre mes études en informatique et de développer des projets personnels de plus en plus ambitieux.
-
-##  Technologies et outils
+## 🛠️ Technologies et outils
 
 - Python
-- Git et GitHub
+- Git & GitHub
 - Linux Mint
 - PySide6 / Qt Designer
 - Kivy
 
-##  Mes projets
+## 🚀 Mes projets
 
 ### ABSOLUTE – The Unwinnable Game
-Jeu développé en Python avec une logique de devinette, un système de statistiques et une interface graphique.
 
-- Développement du code Python.
-- Préparation d'une adaptation Android avec accompagnement.
-- Utilisation de Git et GitHub pour gérer le projet.
+Jeu développé en Python avec un système de devinettes, des statistiques et une interface graphique.
 
-[Voir le projet ABSOLUTE](https://github.com/Laskrams/ABSOLUTE-Android)
+[Découvrir ABSOLUTE](https://github.com/Laskrams/ABSOLUTE-Android)
 
 ### Linsey – Assistant IA personnel
-Projet personnel de développement d'un assistant intelligent.
 
-Objectif : construire progressivement une architecture organisée, modulaire et évolutive, avec Python.
+Projet personnel en cours de développement.
 
-## Les objectifs
+Objectif : concevoir progressivement un assistant intelligent avec une architecture modulaire en Python.
+
+## 🎯 Mes objectifs
 
 - Approfondir Python et la programmation orientée objet.
 - Progresser en algorithmique.
 - Apprendre le développement logiciel.
-- Concevoir des applications et des projets personnels.
-- Poursuivre mes études en informatique.
+- Concevoir des applications de plus en plus ambitieuses.
 
 ---
 
-*Apprendre, construire, comprendre et progresser.
+*Apprendre, construire, comprendre et progresser.*
