@@ -33,4 +33,4 @@ Objectif : concevoir progressivement un assistant intelligent avec une architect
 - Apprendre le développement logiciel.
 - Concevoir des applications de plus en plus ambitieuses.
 
-*Apprendre, construire, comprendre et progresser.
+Apprendre, construire, comprendre et progresser.
